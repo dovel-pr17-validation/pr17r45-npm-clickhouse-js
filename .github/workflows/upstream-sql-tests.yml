@@ -102,7 +102,7 @@ jobs:
           pip install jinja2
 
       - name: Start ClickHouse (version - ${{ matrix.clickhouse }}) in Docker
-        uses: hoverkraft-tech/compose-action@b659c744ee9bed25aea2307c017ad849bd104433 # v3.2.0
+        uses: hoverkraft-tech/compose-action@2b5b9a275511b1f6f417d2095608d6290c10aec4 # v3.2.2
         env:
           CLICKHOUSE_VERSION: ${{ matrix.clickhouse }}
         with:
