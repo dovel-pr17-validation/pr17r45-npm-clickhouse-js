@@ -166,7 +166,7 @@ jobs:
       # The single-node service sends CORS headers, so the browser can reach it
       # cross-origin from the vitest page (see its config.xml).
       - name: Start ClickHouse (stable) in Docker
-        uses: hoverkraft-tech/compose-action@b659c744ee9bed25aea2307c017ad849bd104433 # v3.2.0
+        uses: hoverkraft-tech/compose-action@a11583f8f7c6a024b6092da4a36014dc1b086505 # v3.2.3
         env:
           CLICKHOUSE_VERSION: latest
         with:
